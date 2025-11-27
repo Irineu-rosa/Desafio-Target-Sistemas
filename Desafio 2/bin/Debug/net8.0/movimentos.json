@@ -1,0 +1,13 @@
+{
+  "movimentos": [
+    {
+      "id": "e396cc22-ae7c-4914-a98d-080b1294ba4a",
+      "codigoProduto": 101,
+      "tipo": "Saida",
+      "descricao": "1",
+      "quantidade": 12,
+      "dataHora": "2025-11-26T18:09:07.2683417-03:00",
+      "saldoApos": 138
+    }
+  ]
+}
